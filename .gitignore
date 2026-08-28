@@ -1,0 +1,24 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!example.env
+
+# Dependencies & Builds
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
